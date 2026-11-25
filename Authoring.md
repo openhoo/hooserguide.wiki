@@ -2,11 +2,11 @@
 
 # Write and iterate on a guide
 
-Write one scenario for one task a reader wants to finish. Describe the task in the reader's words, assert its outcome, and capture a screenshot that shows what success looks like. This page walks through editing, checking and running that scenario. For a ready-to-run example, see the [demo feature](https://github.com/openhoo/hooserguide/blob/89a37744687fad97d699acd6d6710dc24d7cf2da/examples/tasks.feature).
+Write one scenario for one task a reader wants to finish. Describe the task in the reader's words, assert its outcome, and capture a screenshot that shows what success looks like. This page walks through editing, checking and running that scenario. For a ready-to-run example, see the [demo feature](https://github.com/openhoo/hooserguide/blob/503d2dc7db8e5c69fa54c5459489f355d13042b1/examples/tasks.feature).
 
 ## Start with an editor workspace
 
-With hooserguide [installed in your application project](https://github.com/openhoo/hooserguide/blob/89a37744687fad97d699acd6d6710dc24d7cf2da/README.md#document-your-app), run:
+With hooserguide [installed in your application project](https://github.com/openhoo/hooserguide/blob/503d2dc7db8e5c69fa54c5459489f355d13042b1/README.md#document-your-app), run:
 
 ```sh
 npx hooserguide init docs/user-guide --base-url http://localhost:3000 --editor
@@ -91,6 +91,8 @@ npx hooserguide lint
 | Editorial warning                                      | Check for missing instructions, introductions, outcomes, figure descriptions, duplicate titles or unfinished placeholders. |
 
 For CI, `npx hooserguide lint --strict --json` exits 1 on warnings as well as errors. The JSON `valid` flag means zero errors. Completed reviews go to stdout even when invalid; config or plugin exceptions go to stderr. Background diagnostics point to their source steps; Outline chapters point to their Examples row. A parse error may use column 1.
+
+The editor's `hg-capture-adjusted-mark` snippet inserts a capture with relative x/y offsets and separate left/right padding. Use it when the locator measures a larger area than the control you mean to highlight. Check the [mark geometry](https://github.com/openhoo/hooserguide/wiki/Reference#adjust-the-area-a-mark-points-to) against an actual capture; static validation cannot measure the UI.
 
 ## Review the planned guide before execution
 

@@ -6,7 +6,7 @@ Use these recipes when a basic scenario needs [a close-up](https://github.com/op
 
 ## Capture a specific panel
 
-This capture from the [HooTasks example](https://github.com/openhoo/hooserguide/blob/89a37744687fad97d699acd6d6710dc24d7cf2da/examples/tasks.feature) keeps the task form readable without surrounding navigation:
+This capture from the [HooTasks example](https://github.com/openhoo/hooserguide/blob/503d2dc7db8e5c69fa54c5459489f355d13042b1/examples/tasks.feature) keeps the task form readable without surrounding navigation:
 
 ```gherkin
 And I capture "Task form in detail"
@@ -27,9 +27,11 @@ And I capture "Task form in detail"
 
 The focus target must be one visible element and contain every mark after padding. The browser takes a masked full-page image, then crops both variants; the report keeps the crop's document coordinates. Explicit arrow origins are relative to the final crop. Very large documents are still subject to the browser's full-page screenshot limits.
 
+If the crop is correct but one outline includes an adjacent icon, keep the crop and fix that mark. Prefer a locator for the exact control. If the locator also covers blank space, for example, `"padding": {"right": -6}` on that mark insets its right edge by six screenshot CSS pixels. To move the entire annotation target without changing its size, use `"offset": {"x": -6}`. See [adjust the marked area](https://github.com/openhoo/hooserguide/wiki/Reference#adjust-the-area-a-mark-points-to) for an example combining the two.
+
 With `autoLabels: "letters"`, marks get A through Z, then AA, AB and so on. Explicit labels are preserved and skipped by the sequence. See the [capture reference](https://github.com/openhoo/hooserguide/wiki/Reference#capture-docstring) for numeric labels, padding limits and mask behavior.
 
-![Focused screenshot with automatically assigned references](https://github.com/openhoo/hooserguide/raw/89a37744687fad97d699acd6d6710dc24d7cf2da/docs/demo/screenshots/01-03.png)
+![Focused screenshot with automatically assigned references](https://github.com/openhoo/hooserguide/raw/503d2dc7db8e5c69fa54c5459489f355d13042b1/docs/demo/screenshots/01-03.png)
 
 ## Fill a form using a Gherkin table
 
