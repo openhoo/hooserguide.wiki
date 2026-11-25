@@ -2,7 +2,7 @@
 
 # Review evidence
 
-Use this page to reproduce the checks behind the example handbooks or understand what previous reviews covered. For reviewing a particular application, start with the [review skill](https://github.com/openhoo/hooserguide/blob/0f44f356a02194b13d6a95ef62e47f0c59d458fa/skills/hooserguide-review/SKILL.md) and the exact run ID.
+Use this page to reproduce the checks behind the example handbooks or understand what previous reviews covered. For reviewing a particular application, start with the [review skill](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/skills/hooserguide-review/SKILL.md) and the exact run ID.
 
 ## November 24, 2026: authoring through offline delivery
 
@@ -33,7 +33,7 @@ Use `npm run demo:docs` to regenerate the tracked examples in `docs/demo/` and `
 
 To reproduce the alignment comparison below, run `npm run review:gallery` in a checkout with the historical 0.2.0 revision. The script compares the old and current capture implementation on the same browser fixtures and writes its intermediate files under `output/review/`.
 
-![Browser captures before and after alignment fixes](https://github.com/openhoo/hooserguide/raw/0f44f356a02194b13d6a95ef62e47f0c59d458fa/docs/media/alignment-review.png)
+![Browser captures before and after alignment fixes](https://github.com/openhoo/hooserguide/raw/3b02247efe76c8c760bbb666cff15b79c8568786/docs/media/alignment-review.png)
 
 ## Earlier reviews
 
@@ -45,7 +45,7 @@ To reproduce the alignment comparison below, run `npm run review:gallery` in a c
 | **0.5.0** | Qualified responsive execution across desktop, tablet and mobile profiles. Tests covered incomplete or mismatched groups, per-screen guidance, raw-image links, PDF overviews/detail pages, narrow-width stacking and profile preservation through rebuild, compare, bundle, CLI, MCP and GitLab.                                                                                                                                                                                   |
 | **0.6.0** | Added static Pages preparation, GitLab job-summary selection, GitHub upload/deployment integration and tests for project subpaths, download links, failed evidence, target collisions and regeneration of previously corrupted reader files.                                                                                                                                                                                                                                        |
 
-![Browser qualification: annotation placement across three engines](https://github.com/openhoo/hooserguide/raw/0f44f356a02194b13d6a95ef62e47f0c59d458fa/docs/media/browser-qualification.png)
+![Browser qualification: annotation placement across three engines](https://github.com/openhoo/hooserguide/raw/3b02247efe76c8c760bbb666cff15b79c8568786/docs/media/browser-qualification.png)
 
 ## Limits of the evidence
 

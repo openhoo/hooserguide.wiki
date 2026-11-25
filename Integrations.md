@@ -142,10 +142,10 @@ Add `"plugins": ["steps.mjs"]` to the config. Handlers receive the original Pick
 
 ## Install agent skills
 
-`hooserguide init --skills` copies the [author](https://github.com/openhoo/hooserguide/blob/0f44f356a02194b13d6a95ef62e47f0c59d458fa/skills/hooserguide-author/SKILL.md) and [review](https://github.com/openhoo/hooserguide/blob/0f44f356a02194b13d6a95ef62e47f0c59d458fa/skills/hooserguide-review/SKILL.md) skills into the guide project's `.agents/skills/`. To install them separately from a consuming project:
+`hooserguide init --skills` copies the [author](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/skills/hooserguide-author/SKILL.md) and [review](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/skills/hooserguide-review/SKILL.md) skills into the guide project's `.agents/skills/`. To install them separately from a consuming project:
 
 ```sh
 npx skills add openhoo/hooserguide --skill hooserguide-author hooserguide-review
 ```
 
-The skills include their own references. Install the runtime and browsers separately. The [development skill](https://github.com/openhoo/hooserguide/blob/0f44f356a02194b13d6a95ef62e47f0c59d458fa/skills/hooserguide-development/SKILL.md) is for contributors working on hooserguide itself.
+The skills include their own references. Install the runtime and browsers separately. The [development skill](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/skills/hooserguide-development/SKILL.md) is for contributors working on hooserguide itself.

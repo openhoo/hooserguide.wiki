@@ -6,7 +6,7 @@ Use these recipes when a basic scenario needs [a close-up](https://github.com/op
 
 ## Capture a specific panel
 
-This capture from the [HooTasks example](https://github.com/openhoo/hooserguide/blob/0f44f356a02194b13d6a95ef62e47f0c59d458fa/examples/tasks.feature) keeps the task form readable without surrounding navigation:
+This capture from the [HooTasks example](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/examples/tasks.feature) keeps the task form readable without surrounding navigation:
 
 ```gherkin
 And I capture "Task form in detail"
@@ -29,7 +29,7 @@ The focus target must be one visible element and contain every mark after paddin
 
 With `autoLabels: "letters"`, marks get A through Z, then AA, AB and so on. Explicit labels are preserved and skipped by the sequence. See the [capture reference](https://github.com/openhoo/hooserguide/wiki/Reference#capture-docstring) for numeric labels, padding limits and mask behavior.
 
-![Focused screenshot with automatically assigned references](https://github.com/openhoo/hooserguide/raw/0f44f356a02194b13d6a95ef62e47f0c59d458fa/docs/demo/screenshots/01-03.png)
+![Focused screenshot with automatically assigned references](https://github.com/openhoo/hooserguide/raw/3b02247efe76c8c760bbb666cff15b79c8568786/docs/demo/screenshots/01-03.png)
 
 ## Fill a form using a Gherkin table
 

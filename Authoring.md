@@ -2,11 +2,11 @@
 
 # Write and iterate on a guide
 
-Write one scenario for one task a reader wants to finish. Describe the task in the reader's words, assert its outcome, and capture a screenshot that shows what success looks like. This page walks through editing, checking and running that scenario. For a ready-to-run example, see the [demo feature](https://github.com/openhoo/hooserguide/blob/0f44f356a02194b13d6a95ef62e47f0c59d458fa/examples/tasks.feature).
+Write one scenario for one task a reader wants to finish. Describe the task in the reader's words, assert its outcome, and capture a screenshot that shows what success looks like. This page walks through editing, checking and running that scenario. For a ready-to-run example, see the [demo feature](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/examples/tasks.feature).
 
 ## Start with an editor workspace
 
-With hooserguide [installed in your application project](https://github.com/openhoo/hooserguide/blob/0f44f356a02194b13d6a95ef62e47f0c59d458fa/README.md#document-your-app), run:
+With hooserguide [installed in your application project](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/README.md#document-your-app), run:
 
 ```sh
 npx hooserguide init docs/user-guide --base-url http://localhost:3000 --editor
@@ -16,6 +16,8 @@ cd docs/user-guide
 The remaining commands on this page run from this guide directory, beside `hooserguide.config.json`. Start your application at the configured URL before generation. For the first chapter, edit `features/get-started.feature`. Add `--skills` at initialization if an agent will author or review the guide.
 
 Open `hooserguide.code-workspace` in an editor with Gherkin support. It provides local JSON schemas, `hg-` step and chapter snippets, tasks for lint, outline, validate and run, and lint diagnostics in the Problems panel. The capture schema works in standalone `*.capture.json` drafts; copy the JSON into a scenario's capture docstring to use it.
+
+In a `.feature` file, choose `hg-capture-lettered-arrow` to insert a letter badge with a matching caption and a fine, open arrow. Tab through the side, length, stroke width and tip options. See the [arrow settings](https://github.com/openhoo/hooserguide/wiki/Reference#connect-a-reference-badge-to-a-control).
 
 An existing guide can run `npx hooserguide editor` beside its config. Setup creates dedicated workspace, snippet and schema files and preserves existing editor settings and tasks. The workspace runs the project's installed CLI.
 
