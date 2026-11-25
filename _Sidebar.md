@@ -23,4 +23,4 @@
 
 - [Architecture](https://github.com/openhoo/hooserguide/wiki/Architecture)
 - [Review evidence](https://github.com/openhoo/hooserguide/wiki/Review)
-- [Contributing](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/CONTRIBUTING.md)
+- [Contributing](https://github.com/openhoo/hooserguide/blob/89a37744687fad97d699acd6d6710dc24d7cf2da/CONTRIBUTING.md)

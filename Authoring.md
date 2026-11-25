@@ -2,11 +2,11 @@
 
 # Write and iterate on a guide
 
-Write one scenario for one task a reader wants to finish. Describe the task in the reader's words, assert its outcome, and capture a screenshot that shows what success looks like. This page walks through editing, checking and running that scenario. For a ready-to-run example, see the [demo feature](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/examples/tasks.feature).
+Write one scenario for one task a reader wants to finish. Describe the task in the reader's words, assert its outcome, and capture a screenshot that shows what success looks like. This page walks through editing, checking and running that scenario. For a ready-to-run example, see the [demo feature](https://github.com/openhoo/hooserguide/blob/89a37744687fad97d699acd6d6710dc24d7cf2da/examples/tasks.feature).
 
 ## Start with an editor workspace
 
-With hooserguide [installed in your application project](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/README.md#document-your-app), run:
+With hooserguide [installed in your application project](https://github.com/openhoo/hooserguide/blob/89a37744687fad97d699acd6d6710dc24d7cf2da/README.md#document-your-app), run:
 
 ```sh
 npx hooserguide init docs/user-guide --base-url http://localhost:3000 --editor
@@ -20,6 +20,8 @@ Open `hooserguide.code-workspace` in an editor with Gherkin support. It provides
 In a `.feature` file, choose `hg-capture-lettered-arrow` to insert a letter badge with a matching caption and a fine, open arrow. Tab through the side, length, stroke width and tip options. See the [arrow settings](https://github.com/openhoo/hooserguide/wiki/Reference#connect-a-reference-badge-to-a-control).
 
 An existing guide can run `npx hooserguide editor` beside its config. Setup creates dedicated workspace, snippet and schema files and preserves existing editor settings and tasks. The workspace runs the project's installed CLI.
+
+When reviewing a draft, lint also flags unfinished figure descriptions, captions without text, automation selectors in reader prose and a final interaction with no following assertion. A control named in a step can use `role=button:Save`; in a caption, call it **Save**. Custom steps may verify their own results: inspect their behavior before adding redundant assertions.
 
 ## Write the reader's instructions alongside the workflow
 

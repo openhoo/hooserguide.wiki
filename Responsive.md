@@ -37,7 +37,7 @@ Each scenario runs once per selected screen, in order, before the next scenario 
 
 ## Choose the presentation
 
-![Responsive PDF overview with independent annotations](https://github.com/openhoo/hooserguide/raw/3b02247efe76c8c760bbb666cff15b79c8568786/docs/media/responsive-pdf.png)
+![Responsive PDF overview with independent annotations](https://github.com/openhoo/hooserguide/raw/89a37744687fad97d699acd6d6710dc24d7cf2da/docs/media/responsive-pdf.png)
 
 | Layout                   | HTML and Markdown                                                                             | PDF                                                                |
 | ------------------------ | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |

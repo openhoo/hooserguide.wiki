@@ -16,7 +16,7 @@ Save this as `hooserguide.config.json` beside your `features/` directory and poi
 }
 ```
 
-Unknown fields are rejected. The [configuration schema](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/schemas/config.schema.json) lists accepted values; the [editor setup](https://github.com/openhoo/hooserguide/wiki/Authoring#start-with-an-editor-workspace) installs a local copy.
+Unknown fields are rejected. The [configuration schema](https://github.com/openhoo/hooserguide/blob/89a37744687fad97d699acd6d6710dc24d7cf2da/schemas/config.schema.json) lists accepted values; the [editor setup](https://github.com/openhoo/hooserguide/wiki/Authoring#start-with-an-editor-workspace) installs a local copy.
 
 | Field               | Default       | Meaning                                                                            |
 | ------------------- | ------------- | ---------------------------------------------------------------------------------- |
@@ -178,7 +178,7 @@ to start with a fine, open arrow.
 | Standard |       2 |          9 | `"filled"` |
 | Bold     |     3.5 |         12 | `"filled"` |
 
-![The same A badge points to the Save button with a fine open, standard filled or bold filled arrow.](https://github.com/openhoo/hooserguide/raw/3b02247efe76c8c760bbb666cff15b79c8568786/docs/media/letter-leaders.png)
+![The same A badge points to the Save button with a fine open, standard filled or bold filled arrow.](https://github.com/openhoo/hooserguide/raw/89a37744687fad97d699acd6d6710dc24d7cf2da/docs/media/letter-leaders.png)
 
 Automatic placement checks marked targets, badges and other extended arrows.
 Check unmarked text and icons in the annotated screenshot against the masked
@@ -191,7 +191,21 @@ See the [authoring guide](https://github.com/openhoo/hooserguide/wiki/Authoring)
 
 ## Reports and failures
 
-Each execution writes a separate run directory. Read `report.json` for the exact selection, browser, profile, viewport, chapter and step results, durations, errors and screenshots. Captures include relative PNG paths, dimensions, annotation bounds and image hashes. Feature paths are absolute in a local run. The [report schema](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/schemas/report.schema.json) is version 1.
+Each execution writes a separate run directory. Read `report.json` for the exact selection, browser, profile, viewport, chapter and step results, durations, errors and screenshots. Captures include relative PNG paths, dimensions, annotation bounds and image hashes. Feature paths are absolute in a local run. The [report schema](https://github.com/openhoo/hooserguide/blob/89a37744687fad97d699acd6d6710dc24d7cf2da/schemas/report.schema.json) is version 1.
+
+To find the source of a figure, look up `chapter.steps[capture.step - 1]`. Its
+`location.line` and `location.column` point into `chapter.source`. For a Scenario
+Outline, the chapter location points to the Examples row and the step location
+points to its shared definition. Background steps retain their own locations.
+Before editing the cited line, compare the feature file's SHA-256 with
+`chapter.sourceSha256`: the lines describe the file at execution time. A rebuild
+keeps those original locations and digest. Older reports have no source trace.
+
+Each traced step records its binding `kind`: `action`, `assertion`, `guidance`,
+`capture` or `custom`. Use the executed step text to judge what an assertion
+proved. A custom handler can take several figures in one step, including a
+diagnostic figure before a failure. The supplied feature digest does not cover
+plugin code or identify the application version.
 
 | Result          | What to open                                                                                                            |
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |

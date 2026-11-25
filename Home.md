@@ -18,11 +18,11 @@ npx playwright install chromium
 npm run demo
 ```
 
-The demo runs a local task app and needs no account or API key. You can also read the [example PDF](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/docs/demo/handbook.pdf), download the [offline ZIP](https://github.com/openhoo/hooserguide/raw/3b02247efe76c8c760bbb666cff15b79c8568786/docs/demo/handbook.zip), or inspect the [scenario that produced them](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/examples/tasks.feature).
+The demo runs a local task app and needs no account or API key. You can also read the [example PDF](https://github.com/openhoo/hooserguide/blob/89a37744687fad97d699acd6d6710dc24d7cf2da/docs/demo/handbook.pdf), download the [offline ZIP](https://github.com/openhoo/hooserguide/raw/89a37744687fad97d699acd6d6710dc24d7cf2da/docs/demo/handbook.zip), or inspect the [scenario that produced them](https://github.com/openhoo/hooserguide/blob/89a37744687fad97d699acd6d6710dc24d7cf2da/examples/tasks.feature).
 
 ## Document your own app
 
-1. From your application project, run `npm install -D github:openhoo/hooserguide#0.9.0` and `npx playwright install chromium`.
+1. From your application project, run `npm install -D github:openhoo/hooserguide#0.10.0` and `npx playwright install chromium`.
 2. Start your app. Run `npx hooserguide init docs/user-guide --base-url http://localhost:3000 --editor` with its actual URL.
 3. Edit `docs/user-guide/features/get-started.feature`. Describe one reader task, assert its outcome, and capture the result. Use the [authoring walkthrough](https://github.com/openhoo/hooserguide/wiki/Authoring#write-the-readers-instructions-alongside-the-workflow) and [step reference](https://github.com/openhoo/hooserguide/wiki/Reference#built-in-step-phrases).
 4. Run `npx hooserguide lint --config docs/user-guide/hooserguide.config.json`, then `npx hooserguide run --config docs/user-guide/hooserguide.config.json`. The second command performs the actions in the scenario; use a test account and data you can change.
@@ -38,4 +38,4 @@ The demo runs a local task app and needs no account or API key. You can also rea
 | Connect an agent or call the TypeScript API             | [Integrations](https://github.com/openhoo/hooserguide/wiki/Integrations)                                                                             |
 | Generate in CI or publish a static handbook             | [GitLab component](https://github.com/openhoo/hooserguide/wiki/GitLab) · [Pages](https://github.com/openhoo/hooserguide/wiki/Pages)                                                       |
 | Diagnose a failed run or missing export                 | [Troubleshooting](https://github.com/openhoo/hooserguide/wiki/Troubleshooting)                                                                         |
-| Change hooserguide itself                               | [Architecture](https://github.com/openhoo/hooserguide/wiki/Architecture) · [Review evidence](https://github.com/openhoo/hooserguide/wiki/Review) · [Contributing](https://github.com/openhoo/hooserguide/blob/3b02247efe76c8c760bbb666cff15b79c8568786/CONTRIBUTING.md)  |
+| Change hooserguide itself                               | [Architecture](https://github.com/openhoo/hooserguide/wiki/Architecture) · [Review evidence](https://github.com/openhoo/hooserguide/wiki/Review) · [Contributing](https://github.com/openhoo/hooserguide/blob/89a37744687fad97d699acd6d6710dc24d7cf2da/CONTRIBUTING.md)  |
